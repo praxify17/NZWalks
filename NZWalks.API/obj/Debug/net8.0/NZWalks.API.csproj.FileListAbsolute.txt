@@ -1,0 +1,8 @@
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.csproj.AssemblyReference.cache
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.AssemblyInfoInputs.cache
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.AssemblyInfo.cs
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.csproj.CoreCompileInputs.cache
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.MvcApplicationPartsAssemblyInfo.cs
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net8.0\NZWalks.API.MvcApplicationPartsAssemblyInfo.cache
