@@ -13,22 +13,26 @@ namespace NZWalks.API.Controllers
 {
 	[Route("api/[controller]")]
 	[ApiController]
-	[Authorize]
 	public class RegionsController : ControllerBase
 	{
 		private readonly NZWalksDbContext dbContext;
 		private readonly IRegionRepository regionRepository;
 		private readonly IMapper mapper;
+		private readonly ILogger<RegionsController> logger;
 
-		public RegionsController(NZWalksDbContext dbContext, IRegionRepository regionRepository,
-			IMapper mapper)
+		public RegionsController(NZWalksDbContext dbContext,
+			IRegionRepository regionRepository,
+			IMapper mapper,
+			ILogger<RegionsController> logger)
 		{
 			this.dbContext = dbContext;
 			this.regionRepository = regionRepository;
 			this.mapper = mapper;
+			this.logger = logger;
 		}
 
 		[HttpGet]
+		//[Authorize(Roles ="Reader")]
 		public async Task<IActionResult> GetAll()
 		{
 			//Get Data from database - Domain models
@@ -40,6 +44,7 @@ namespace NZWalks.API.Controllers
 
 		[HttpGet]
 		[Route("id")]
+		//[Authorize(Roles = "Reader")]
 		public async Task<IActionResult> GetById(Guid id)
 		{
 			var regionDomain = await regionRepository.GetByIdAsync(id);
@@ -51,7 +56,8 @@ namespace NZWalks.API.Controllers
 		}
 
 		[HttpPost]
-		[ValidateModelAttribute]
+		[ValidateModel]
+		//[Authorize(Roles = "Writer")]
 		public async Task<IActionResult> CreateRegion(AddRegionRequestDto addRegionRequestDto)
 		{
 			var regionDomainModel = mapper.Map<Region>(addRegionRequestDto);
@@ -67,7 +73,8 @@ namespace NZWalks.API.Controllers
 
 		[HttpPut]
 		[Route("{id:Guid}")]
-		[ValidateModelAttribute]
+		[ValidateModel]
+		//[Authorize(Roles = "Writer")]
 		public async Task<IActionResult> Update([FromRoute] Guid id, [FromBody] UpdateReqionRequestDto updateReqionRequestDto)
 		{
 			var regionDomainModel = mapper.Map<Region>(updateReqionRequestDto);
@@ -83,6 +90,7 @@ namespace NZWalks.API.Controllers
 
 		[HttpDelete]
 		[Route("{id:Guid}")]
+		//[Authorize(Roles = "Writer, Reader")]
 		public async Task<IActionResult> Delete([FromRoute] Guid id)
 		{ 
 			var regionDomainModel = await regionRepository.DeleteAsync(id);

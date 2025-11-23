@@ -21,6 +21,9 @@ namespace NZWalks.API.Mappings
 			// Difficulty mappings
 			CreateMap<Difficulty, DifficultyDto>().ReverseMap();
 
+			CreateMap<AddProductRequestDto, AddProductRequestDto>().ReverseMap();
+			CreateMap<Product, ProductDto>().ReverseMap();
+
 			// Removed incorrect mapping: UpdateReqionRequestDto <-> Difficulty
 		}
 	}

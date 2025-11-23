@@ -1,0 +1,84 @@
+﻿@model IEnumerable<NZWalks.UI.Models.DTO.ProductDto>
+
+@{
+}
+
+<h1 class="mt-3">Product</h1>
+
+<div class="d-flex justify-content-end">
+    <a class="btn btn-secondary" asp-controller="Product" asp-action="Add">Add Product</a>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Condition</th>
+            <th>Image</th>
+            <th>Year</th>
+            <th>Hide Year</th>
+            <th>Sequence</th>
+            <th>Is Shop</th>
+            <th>Is Reserved</th>
+            <th>Is In Stock</th>
+            <th>Destination Charge</th>
+            <th>Tariff Surcharge</th>
+            <th>MSRP</th>
+            <th>Min Price</th>
+            <th>Max Price</th>
+            <th>DMS Price</th>
+            <th>Price Label</th>
+            <th>Is Call For Price</th>
+            <th>Sale Active</th>
+            <th>Sale Description</th>
+            <th>Sale Start Date</th>
+            <th>Sale End Date</th>
+            <th>Sale Pricing Rule Type</th>
+            <th>Sale Pricing Rule Value</th>
+            <th>Sale Price</th>
+            <th>Show Sale Banner</th>
+            <th>Brand</th>
+            <th>Type</th>
+            <th>SubType</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model)
+        {
+            <tr>
+                <td>@product.Name</td>
+                <td>@product.Description</td>
+                <td>@product.Price</td>
+                <td>@product.Condition</td>
+                <td>@product.Image</td>
+                <td>@product.Year</td>
+                <td>@product.HideYear</td>
+                <td>@product.Sequence</td>
+                <td>@product.IsShop</td>
+                <td>@product.IsReserved</td>
+                <td>@product.IsInStock</td>
+                <td>@product.DestinationCharge</td>
+                <td>@product.TariffSurcharge</td>
+                <td>@product.MSRP</td>
+                <td>@product.MinPrice</td>
+                <td>@product.MaxPrice</td>
+                <td>@product.DMSPrice</td>
+                <td>@product.PriceLabel</td>
+                <td>@product.IsCallForPrice</td>
+                <td>@product.SaleActive</td>
+                <td>@product.SaleDescription</td>
+                <td>@product.SaleStartDate</td>
+                <td>@product.SaleEndDate</td>
+                <td>@product.SalePricingRuleType</td>
+                <td>@product.SalePricingRuleValue</td>
+                <td>@product.SalePrice</td>
+                <td>@product.ShowSaleBanner</td>
+                <td>@product.Brand?.Name</td>
+                <td>@product.Type?.Name</td>
+                <td>@product.SubType?.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>

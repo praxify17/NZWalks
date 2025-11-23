@@ -52,6 +52,15 @@ D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Serilog.Sinks.File.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
@@ -64,13 +73,11 @@ D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Composition.Runtime.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Composition.TypedParts.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Drawing.Common.dll
-D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Formats.Asn1.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Memory.Data.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Runtime.Caching.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Security.Permissions.dll
-D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Text.Json.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\System.Windows.Extensions.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
 D:\NZWalks\NZWalks\NZWalks.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
@@ -157,6 +164,7 @@ D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.AssemblyInfo.cs
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.csproj.CoreCompileInputs.cache
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.MvcApplicationPartsAssemblyInfo.cs
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.MvcApplicationPartsAssemblyInfo.cache
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.sourcelink.json
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
@@ -165,6 +173,7 @@ D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\staticwebassets.build.json
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\staticwebassets.build.json.cache
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\staticwebassets.development.json
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\swae.build.ex.cache
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks..A36796ED.Up2Date
 D:\NZWalks\NZWalks\NZWalks.API\obj\Debug\net9.0\NZWalks.API.dll
